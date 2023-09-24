@@ -3,22 +3,39 @@
 for i in range(2,-200, -12):
 ...   print(i)
 2
+
 -10
+
 -22
+
 -34
+
 -46
+
 -58
+
 -70
+
 -82
+
 -94
+
 -106
+
 -118
+
 -130
+
 -142
+
 -154
+
 -166
+
 -178
+
 -190
+
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/59b3ae6b-38d4-4035-bbcf-e423013b02d0)
 
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/160a9175-85b0-43b1-bcce-c2e81817bc26)
