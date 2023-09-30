@@ -1,6 +1,6 @@
 3 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/f5025774-680e-46e4-8575-e2459a105908)
-```def is_power_of(number, base):
-  % Base case: when number is smaller than base.
+``` def is_power_of(number, base):
+  # Base case: when number is smaller than base.
   if number < base:
     % If number is equal to 1, it's a power (base**0).
     return number == 1
@@ -10,8 +10,7 @@
 
 print(is_power_of(8,2)) # Should be True
 print(is_power_of(64,4)) # Should be True
-print(is_power_of(70,10)) # Should be False
-```
+print(is_power_of(70,10)) # Should be False ```
 
 
 
