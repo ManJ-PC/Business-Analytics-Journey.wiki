@@ -1,3 +1,6 @@
+3 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/f5025774-680e-46e4-8575-e2459a105908)
+
+
 2 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/0a93467c-0336-41f0-9b27-d47227d5702f)
 
 1 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/04ebde3b-ab8c-4bd8-9cc1-4c022b1f1265)
