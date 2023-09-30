@@ -1,20 +1,21 @@
 3 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/f5025774-680e-46e4-8575-e2459a105908)
+
 ``` def is_power_of(number, base):
   # Base case: when number is smaller than base.
   if number < base:
-    % If number is equal to 1, it's a power (base**0).
+    # If number is equal to 1, it's a power (base**0).
     return number == 1
 
-  % Recursive case: keep dividing number by base.
+  # Recursive case: keep dividing number by base.
   return is_power_of(number/base, base)
 
 print(is_power_of(8,2)) # Should be True
 print(is_power_of(64,4)) # Should be True
 print(is_power_of(70,10)) # Should be False ```
 
+stop
 
-
-```def count_users(group):
+```{ def count_users(group):
   count = 0
   for member in get_members(group):
     count += 1
@@ -24,7 +25,7 @@ print(is_power_of(70,10)) # Should be False ```
 
 print(count_users("sales")) # Should be 3
 print(count_users("engineering")) # Should be 8
-print(count_users("everyone")) # Should be 18```
+print(count_users("everyone")) # Should be 18 }```
 
 
 2 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/0a93467c-0336-41f0-9b27-d47227d5702f)
