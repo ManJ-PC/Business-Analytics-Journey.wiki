@@ -1,11 +1,11 @@
 3 - ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/f5025774-680e-46e4-8575-e2459a105908)
 def is_power_of(number, base):
-  # Base case: when number is smaller than base.
+  % Base case: when number is smaller than base.
   if number < base:
-    # If number is equal to 1, it's a power (base**0).
+    % If number is equal to 1, it's a power (base**0).
     return number == 1
 
-  # Recursive case: keep dividing number by base.
+  % Recursive case: keep dividing number by base.
   return is_power_of(number/base, base)
 
 print(is_power_of(8,2)) # Should be True
