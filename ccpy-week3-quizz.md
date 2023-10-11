@@ -1,5 +1,5 @@
 Final:
-def is_palindrome(input_string):
+`def is_palindrome(input_string):
     # Two variables are initialized as string date types using empty 
     # quotes: "reverse_string" to hold the "input_string" in reverse
     # order and "new_string" to hold the "input_string" minus the 
@@ -30,7 +30,7 @@ def is_palindrome(input_string):
 		
     # Otherwise, return False.
     return False
-
+`
 
 print(is_palindrome("Never Odd or Even")) # Should be True
 print(is_palindrome("abc")) # Should be False
