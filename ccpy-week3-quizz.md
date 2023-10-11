@@ -1,5 +1,5 @@
 Final:
-`def is_palindrome(input_string):
+def is_palindrome(input_string):
     # Two variables are initialized as string date types using empty 
     # quotes: "reverse_string" to hold the "input_string" in reverse
     # order and "new_string" to hold the "input_string" minus the 
@@ -30,11 +30,6 @@ Final:
 		
     # Otherwise, return False.
     return False
-`
-
-print(is_palindrome("Never Odd or Even")) # Should be True
-print(is_palindrome("abc")) # Should be False
-print(is_palindrome("kayak")) # Should be True
 
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/b0b053d9-dce4-4f61-90ae-0692e2a4d37e)
 
