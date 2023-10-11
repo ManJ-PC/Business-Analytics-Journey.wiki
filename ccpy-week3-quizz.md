@@ -35,6 +35,7 @@ def is_palindrome(input_string):
 print(is_palindrome("Never Odd or Even")) # Should be True
 print(is_palindrome("abc")) # Should be False
 print(is_palindrome("kayak")) # Should be True
+
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/b0b053d9-dce4-4f61-90ae-0692e2a4d37e)
 
 
