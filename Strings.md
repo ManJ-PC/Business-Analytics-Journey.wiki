@@ -1,3 +1,5 @@
+ch.4
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/fe164b58-a21b-4caf-b0be-a4c93ad50712)
 
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/5821891d-ad94-4675-993d-b7bbac35ba43)
 
