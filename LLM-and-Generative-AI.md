@@ -1,0 +1,7 @@
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/40799330-6ed3-44f0-9e51-fcd5b0b99c73)
+
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/4d841199-9d1d-49d1-b5a1-478ee48db421)
+
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/6c17aaa7-1f69-45e5-b85a-9890200dc1cb)
+
+
