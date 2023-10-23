@@ -1,3 +1,7 @@
+
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/5821891d-ad94-4675-993d-b7bbac35ba43)
+
+
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/838f5917-c6c2-42cd-91f0-7a2aa177e784)
 String Reference Guide
 Este item contém conteúdos que não estão traduzidos
