@@ -1,5 +1,6 @@
 Welcome to the Business-Analytics-Journey wiki!
 
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/33fa7db0-372f-467d-a615-8e5fa177ec11)
 
 OOP
 
