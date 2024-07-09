@@ -1,5 +1,11 @@
 Welcome to the Business-Analytics-Journey wiki!
 
+In addition to the __init__ constructor special method, there is also the __str__ special method. This method allows us to define how an instance of an object will be printed when it’s passed to the print() function. If an object doesn’t have this special method defined, it will wind up using the default representation, which will print the position of the object in memory. Not super useful. Here is our Apple class, with the __str__ method added:
+
+![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/de3e826b-abd0-44bc-b235-8710ef57c7f2)
+
+
+
 class Person:
     def __init__(self, name):
         self.name =name
