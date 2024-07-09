@@ -14,6 +14,7 @@ Welcome to the Business-Analytics-Journey wiki!
     `print("Hello! My name is {name}.".format(name=self.name)) `
 
 `help(Person)`
+
 --
 
 In addition to the __init__ constructor special method, there is also the __str__ special method. This method allows us to define how an instance of an object will be printed when it’s passed to the print() function. If an object doesn’t have this special method defined, it will wind up using the default representation, which will print the position of the object in memory. Not super useful. Here is our Apple class, with the __str__ method added:
@@ -78,50 +79,85 @@ Creating new instances of class objects can be a great way to keep track of valu
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/33fa7db0-372f-467d-a615-8e5fa177ec11)
 
 `# “If you have an apple and I have an apple and we exchange these apples then`
+
 `# you and I will still each have one apple. But if you have an idea and I have`
+
 `# an idea and we exchange these ideas, then each of us will have two ideas.”`
+
 `# George Bernard Shaw`
 
 `class Person:`
+
     `apples = 0`
+
     `ideas = 0`
 
 `johanna = Person()`
+
 `johanna.apples = 1`
+
 `johanna.ideas = 1`
 
 `martin = Person()`
+
 `martin.apples = 2`
+
 `martin.ideas = 1`
 
 `def exchange_apples(you, me):`
+
 `#Here, despite G.B. Shaw's quote, our characters have started with       #different amounts of apples so we can better observe the results. `
+
 `#We're going to have Martin and Johanna exchange ALL their apples with #one another.`
+
 `#Hint: how would you switch values of variables, `
+
 `#so that "you" and "me" will exchange ALL their apples with one another?`
+
 `#Do you need a temporary variable to store one of the values?`
+
 `#You may need more than one line of code to do that, which is OK. `
+
     `tmp = you.apples`
+
     `you.apples = me.apples`
+
     `me.apples = tmp`
+
     `return you.apples, me.apples`
+
     
 `def exchange_ideas(you, me):`
+
     `#"you" and "me" will share our ideas with one another.`
+
     `#What operations need to be performed, so that each object receives`
+
     `#the shared number of ideas?`
+
     `#Hint: how would you assign the total number of ideas to `
+
     `#each idea attribute? Do you need a temporary variable to store `
+
     `#the sum of ideas, or can you find another way? `
+
     `#Use as many lines of code as you need here.`
+
     `total = you.ideas + me.ideas `
+
     `you.ideas = me.ideas = total`
+
     `return you.ideas, me.ideas`
 
+
 `exchange_apples(johanna, martin)`
+
 `print("Johanna has {} apples and Martin has {} apples".format(johanna.apples, martin.apples))`
+
 `exchange_ideas(johanna, martin)`
+
 `print("Johanna has {} ideas and Martin has {} ideas".format(johanna.ideas, martin.ideas))`
+
 
 Correct
 Awesome! You’re getting used to using instances of class
@@ -132,9 +168,13 @@ The City class has the following attributes: name, country (where the city is lo
 
 `# define a basic city class
 class City:
+
 	name = ""
+
 	country = ""
+
 	elevation = 0 
+
 	population = 0
 
 # create a new instance of the City class and
