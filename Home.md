@@ -1,5 +1,18 @@
 Welcome to the Business-Analytics-Journey wiki!
 
+class Person:
+    def __init__(self, name):
+        self.name =name
+    def greeting(self):
+        # Should return "hi, my name is " followed by the name of the Person.
+        return print("hi, my name is ", self.name)
+
+# Create a new instance with a name of your choice
+some_person = Person('Márcia')  
+# Call the greeting method
+print(some_person.greeting())
+
+
 What Is a Method?
 Calling methods on objects executes functions that operate on attributes of a specific instance of the class. This means that calling a method on a list, for example, only modifies that instance of a list, and not all lists globally. We can define methods within a class by creating functions inside the class definition. These instance methods can take a parameter called self which represents the instance the method is being executed on. This will allow you to access attributes of the instance using dot notation, like self.name, which will access the name attribute of that specific instance of the class object. When you have variables that contain different values for different instances, these are called instance variables.
 
