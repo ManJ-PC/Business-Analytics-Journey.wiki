@@ -1,5 +1,9 @@
 Welcome to the Business-Analytics-Journey wiki!
 
+What Is a Method?
+Calling methods on objects executes functions that operate on attributes of a specific instance of the class. This means that calling a method on a list, for example, only modifies that instance of a list, and not all lists globally. We can define methods within a class by creating functions inside the class definition. These instance methods can take a parameter called self which represents the instance the method is being executed on. This will allow you to access attributes of the instance using dot notation, like self.name, which will access the name attribute of that specific instance of the class object. When you have variables that contain different values for different instances, these are called instance variables.
+
+
 ![image](https://github.com/ManJ-PC/Business-Analytics-Journey/assets/7607213/33fa7db0-372f-467d-a615-8e5fa177ec11)
 
 OOP
@@ -13,6 +17,18 @@ q to quit of documentation
 Dot notation: lets you acess any of the abilities the object have (called methods) or information it might store (called attributes)
 set or retrieve object attributes, call methods associated with the class.
 
-def Apple:
-  eat(proportion):
+class Apple:
+  qtd = 0 (gramas)
+  def set_qtd(qt):
+    self.qtd = qt
+  def eat(proportion):
     self.qtd -= proportion
+
+class Dog:
+  years = 0
+  def dog_years(self):
+    return self.years * 7
+    
+fido=Dog()
+fido.years=3
+print(fido.dog_years())
