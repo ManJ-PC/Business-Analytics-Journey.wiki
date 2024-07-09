@@ -10,3 +10,8 @@ type, dir, contents is different (all attributes and methods of class
 help: tell us how to use them (methods), say parameters and return type, when is optional they have between square brackets [parameter optional]
 q to quit of documentation
 Dot notation: lets you acess any of the abilities the object have (called methods) or information it might store (called attributes)
+set or retrieve object attributes, call methods associated with the class.
+
+def Apple:
+  eat(proportion):
+    self.qtd -= proportion
