@@ -22,17 +22,25 @@ In addition to the __init__ constructor special method, there is also the __str_
 
 
 
-class Person:
-    def __init__(self, name):
-        self.name =name
-    def greeting(self):
-        # Should return "hi, my name is " followed by the name of the Person.
-        return print("hi, my name is ", self.name)
+`class Person:`
 
-# Create a new instance with a name of your choice
-some_person = Person('Márcia')  
-# Call the greeting method
-print(some_person.greeting())
+    `def __init__(self, name):`
+
+        `self.name =name`
+
+    `def greeting(self):`
+
+        `# Should return "hi, my name is " followed by the name of the Person.`
+
+        `return print("hi, my name is ", self.name)`
+
+`# Create a new instance with a name of your choice`
+
+`some_person = Person('Márcia')  `
+
+`# Call the greeting method`
+
+`print(some_person.greeting())`
 
 
 What Is a Method?
