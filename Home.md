@@ -60,18 +60,28 @@ q to quit of documentation
 Dot notation: lets you acess any of the abilities the object have (called methods) or information it might store (called attributes)
 set or retrieve object attributes, call methods associated with the class.
 
-class Apple:
-  qtd = 0 (gramas)
-  def set_qtd(qt):
-    self.qtd = qt
-  def eat(proportion):
-    self.qtd -= proportion
+`class Apple:`
 
-class Dog:
-  years = 0
-  def dog_years(self):
-    return self.years * 7
+  `qtd = 0 (gramas)`
+
+  `def set_qtd(qt):`
+
+    `self.qtd = qt`
+
+  `def eat(proportion):`
+
+    `self.qtd -= proportion`
+
+`class Dog:`
+
+  `years = 0`
+
+  `def dog_years(self):`
+
+    `return self.years * 7`
     
-fido=Dog()
-fido.years=3
-print(fido.dog_years())
+`fido=Dog()`
+
+`fido.years=3`
+
+`print(fido.dog_years())`
